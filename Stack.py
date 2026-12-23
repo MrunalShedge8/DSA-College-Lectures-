@@ -1,3 +1,4 @@
+# Stack using linked list
 class Node:
     def __init__(self, value):
         self.data=value
